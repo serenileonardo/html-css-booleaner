@@ -1,0 +1,20 @@
+.imgs {
+    margin: 0%;
+}
+
+.fontesito {
+    color: rgb(25, 163, 222);
+}
+
+.data {
+    font-weight: 30%;
+}
+
+.sfondo-header {
+    background-color: rgb(25, 122, 186);
+    background-image: url(pattern.png);
+    background-size: cover;
+    display: block;
+    height: 100px;
+    ;
+}

@@ -2,19 +2,41 @@
     margin: 0%;
 }
 
-.fontesito {
-    color: rgb(25, 163, 222);
-}
-
 .data {
     font-weight: 30%;
 }
 
-.sfondo-header {
-    background-color: rgb(25, 122, 186);
-    background-image: url(pattern.png);
-    background-size: cover;
-    display: block;
-    height: 100px;
-    ;
+.header {
+
+    background-color: rgb(31, 161, 247);
+    background-image: url(../img/pattern.png);
+    padding-top: 38px;
+    background-size: 14em;
+}
+
+.logo-booleaner {
+        width: 23%;
+}
+
+
+.finale {
+    color: rgb(149, 145, 145);
+}
+
+.data {
+    margin-bottom: 7%;
+    margin-top: -4%;
+}
+
+.back-head{
+    background-color: dodgerblue;
+    color: white;
+}
+
+.color-tab {
+    background-color: rgb(146, 224, 255);
+}
+
+.fonti {
+    color: dodgerblue;
 }
